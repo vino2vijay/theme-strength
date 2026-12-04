@@ -726,5 +726,31 @@
   "MATERIALS": 1.01,
   "URANIUM": 3.06,
   "CRYPTO MINERS": 2.1
+ },
+ "2026-12-04": {
+  "PHOTONICS": -6.3,
+  "CRYPTO BROKERS": -6.82,
+  "ENERGY": 1.59,
+  "AI DATACENTER": -5.16,
+  "SOFTWARE": 0.08,
+  "BITCOIN": -6.59,
+  "GENOMICS": 0.14,
+  "SEMIS": -4.63,
+  "TECH": -2.31,
+  "UTILITIES": 0.9,
+  "SILVER": 1.97,
+  "GOLD": 2.68,
+  "CYBER": 2.79,
+  "MAG 7": -1.06,
+  "MEMORY": -3.69,
+  "SPACE": -1.38,
+  "HEALTHCARE": 3.04,
+  "BIOTECH": 1.39,
+  "GOLD MINERS": 3.59,
+  "CHINA TECH": 0.01,
+  "REGIONAL BANK": 1.13,
+  "MATERIALS": 2.19,
+  "URANIUM": -2.31,
+  "CRYPTO MINERS": -8.05
  }
 }
