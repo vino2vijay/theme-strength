@@ -1,12 +1,12 @@
 {
- "session": "2026-12-04",
- "generated": "2026-12-04 16:40 ET",
+ "session": "2026-12-08",
+ "generated": "2026-12-08 19:21 ET",
  "source": "alpaca",
- "data_time": "close",
- "spy_chg": -1.46,
- "spy_close": 728.21,
- "leading": 9,
- "lagging": 11,
+ "data_time": "15:59 ET",
+ "spy_chg": 0.48,
+ "spy_close": 724.57,
+ "leading": 3,
+ "lagging": 7,
  "rules": {
   "buy": 2.0,
   "lead": 1.0,
@@ -14,246 +14,110 @@
  },
  "themes": [
   {
-   "theme": "GOLD MINERS",
-   "etf": "GDX",
-   "theme_chg": 2.12,
-   "rs": 3.59,
-   "best": "NEM",
-   "best_chg": 3.23,
-   "best_above_open": true,
-   "members": [
-    {
-     "name": "NEM",
-     "chg": 3.23
-    },
-    {
-     "name": "AU",
-     "chg": 2.29
-    },
-    {
-     "name": "AEM",
-     "chg": 2.14
-    },
-    {
-     "name": "WPM",
-     "chg": 1.89
-    },
-    {
-     "name": "KGC",
-     "chg": 1.2
-    }
-   ],
-   "day": 4,
-   "action": "LEADING"
-  },
-  {
-   "theme": "HEALTHCARE",
-   "etf": "XLV",
-   "theme_chg": 1.57,
-   "rs": 3.04,
-   "best": "LLY",
-   "best_chg": 2.34,
-   "best_above_open": true,
-   "members": [
-    {
-     "name": "LLY",
-     "chg": 2.34
-    },
-    {
-     "name": "JNJ",
-     "chg": 1.52
-    },
-    {
-     "name": "ABBV",
-     "chg": 1.31
-    },
-    {
-     "name": "MRK",
-     "chg": 1.26
-    },
-    {
-     "name": "UNH",
-     "chg": -0.21
-    }
-   ],
-   "day": 1,
-   "action": "BUY WINDOW"
-  },
-  {
    "theme": "CYBER",
    "etf": "HACK",
-   "theme_chg": 1.33,
-   "rs": 2.79,
-   "best": "S",
-   "best_chg": 20.11,
+   "theme_chg": 4.68,
+   "rs": 4.2,
+   "best": "FTNT",
+   "best_chg": 9.64,
    "best_above_open": true,
    "members": [
     {
-     "name": "S",
-     "chg": 20.11
-    },
-    {
      "name": "FTNT",
-     "chg": 8.36
-    },
-    {
-     "name": "NET",
-     "chg": 2.96
-    },
-    {
-     "name": "PANW",
-     "chg": 1.03
+     "chg": 9.64
     },
     {
      "name": "ZS",
-     "chg": -1.86
+     "chg": 4.96
     },
     {
      "name": "CRWD",
-     "chg": -2.0
+     "chg": 4.83
+    },
+    {
+     "name": "S",
+     "chg": 4.55
+    },
+    {
+     "name": "NET",
+     "chg": 3.77
+    },
+    {
+     "name": "PANW",
+     "chg": 3.48
     }
    ],
-   "day": 4,
+   "day": 5,
    "action": "LEADING"
   },
   {
-   "theme": "GOLD",
-   "etf": "IAU",
-   "theme_chg": 1.22,
-   "rs": 2.68,
-   "best": "IAU",
-   "best_chg": 1.22,
-   "best_above_open": true,
-   "members": [],
-   "day": 2,
-   "action": "BUY WINDOW"
-  },
-  {
-   "theme": "MATERIALS",
-   "etf": "XLB",
-   "theme_chg": 0.73,
-   "rs": 2.19,
-   "best": "NUE",
-   "best_chg": 4.26,
+   "theme": "SOFTWARE",
+   "etf": "IGV",
+   "theme_chg": 3.88,
+   "rs": 3.4,
+   "best": "PLTR",
+   "best_chg": 3.6,
    "best_above_open": true,
    "members": [
     {
-     "name": "NUE",
-     "chg": 4.26
+     "name": "PLTR",
+     "chg": 3.6
     },
     {
-     "name": "SHW",
-     "chg": 0.55
+     "name": "INTU",
+     "chg": 3.36
     },
     {
-     "name": "FCX",
-     "chg": 0.48
+     "name": "NOW",
+     "chg": 3.16
     },
     {
-     "name": "LIN",
-     "chg": 0.15
+     "name": "MSFT",
+     "chg": 3.01
     },
     {
-     "name": "APD",
-     "chg": -1.57
-    }
-   ],
-   "day": 2,
-   "action": "BUY WINDOW"
-  },
-  {
-   "theme": "SILVER",
-   "etf": "SLV",
-   "theme_chg": 0.51,
-   "rs": 1.97,
-   "best": "HL",
-   "best_chg": 0.93,
-   "best_above_open": true,
-   "members": [
-    {
-     "name": "HL",
-     "chg": 0.93
+     "name": "ADBE",
+     "chg": 2.65
     },
     {
-     "name": "PAAS",
-     "chg": 0.67
+     "name": "ORCL",
+     "chg": 2.55
     },
     {
-     "name": "AG",
-     "chg": 0.0
-    }
-   ],
-   "day": 3,
-   "action": "LEADING"
-  },
-  {
-   "theme": "ENERGY",
-   "etf": "XLE",
-   "theme_chg": 0.13,
-   "rs": 1.59,
-   "best": "XOM",
-   "best_chg": 0.58,
-   "best_above_open": true,
-   "members": [
-    {
-     "name": "XOM",
-     "chg": 0.58
-    },
-    {
-     "name": "EOG",
-     "chg": 0.11
-    },
-    {
-     "name": "CVX",
-     "chg": -0.03
-    },
-    {
-     "name": "COP",
-     "chg": -0.13
-    },
-    {
-     "name": "OXY",
-     "chg": -0.78
-    },
-    {
-     "name": "SLB",
-     "chg": -1.43
-    },
-    {
-     "name": "BE",
-     "chg": -5.13
+     "name": "CRM",
+     "chg": 1.73
     }
    ],
    "day": 1,
-   "action": "LEADING"
+   "action": "BUY WINDOW"
   },
   {
-   "theme": "BIOTECH",
-   "etf": "XBI",
-   "theme_chg": -0.08,
-   "rs": 1.39,
-   "best": "VRTX",
-   "best_chg": 2.73,
+   "theme": "TECH",
+   "etf": "XLK",
+   "theme_chg": 1.48,
+   "rs": 1.0,
+   "best": "MSFT",
+   "best_chg": 3.01,
    "best_above_open": true,
    "members": [
     {
-     "name": "VRTX",
-     "chg": 2.73
+     "name": "MSFT",
+     "chg": 3.01
     },
     {
-     "name": "REGN",
-     "chg": 1.81
+     "name": "ORCL",
+     "chg": 2.55
     },
     {
-     "name": "GILD",
-     "chg": 1.77
+     "name": "AAPL",
+     "chg": 1.12
     },
     {
-     "name": "AMGN",
-     "chg": 1.61
+     "name": "AVGO",
+     "chg": 0.81
     },
     {
-     "name": "ALNY",
+     "name": "NVDA",
      "chg": -0.14
     }
    ],
@@ -261,169 +125,62 @@
    "action": "LEADING"
   },
   {
-   "theme": "REGIONAL BANK",
-   "etf": "KRE",
-   "theme_chg": -0.34,
-   "rs": 1.13,
-   "best": "ZION",
-   "best_chg": -0.18,
-   "best_above_open": false,
-   "members": [
-    {
-     "name": "ZION",
-     "chg": -0.18
-    },
-    {
-     "name": "RF",
-     "chg": -0.23
-    },
-    {
-     "name": "HBAN",
-     "chg": -0.28
-    },
-    {
-     "name": "CFG",
-     "chg": -1.27
-    },
-    {
-     "name": "KEY",
-     "chg": -1.34
-    }
-   ],
-   "day": 1,
-   "action": "LEADING"
-  },
-  {
-   "theme": "UTILITIES",
-   "etf": "XLU",
-   "theme_chg": -0.56,
-   "rs": 0.9,
-   "best": "DUK",
-   "best_chg": 0.6,
-   "best_above_open": false,
-   "members": [
-    {
-     "name": "DUK",
-     "chg": 0.6
-    },
-    {
-     "name": "NEE",
-     "chg": -0.07
-    },
-    {
-     "name": "SO",
-     "chg": -0.31
-    },
-    {
-     "name": "VST",
-     "chg": -3.47
-    },
-    {
-     "name": "CEG",
-     "chg": -5.86
-    }
-   ],
-   "day": 0,
-   "action": "QUIET"
-  },
-  {
-   "theme": "GENOMICS",
-   "etf": "ARKG",
-   "theme_chg": -1.33,
-   "rs": 0.14,
-   "best": "CRSP",
-   "best_chg": -2.26,
-   "best_above_open": false,
-   "members": [
-    {
-     "name": "CRSP",
-     "chg": -2.26
-    },
-    {
-     "name": "BEAM",
-     "chg": -2.65
-    },
-    {
-     "name": "ILMN",
-     "chg": -3.28
-    },
-    {
-     "name": "NTLA",
-     "chg": -3.73
-    },
-    {
-     "name": "TWST",
-     "chg": -6.89
-    }
-   ],
-   "day": 0,
-   "action": "QUIET"
-  },
-  {
-   "theme": "SOFTWARE",
-   "etf": "IGV",
-   "theme_chg": -1.39,
-   "rs": 0.08,
-   "best": "INTU",
-   "best_chg": 1.56,
+   "theme": "CHINA TECH",
+   "etf": "KWEB",
+   "theme_chg": 1.44,
+   "rs": 0.96,
+   "best": "PDD",
+   "best_chg": 2.84,
    "best_above_open": true,
    "members": [
     {
-     "name": "INTU",
-     "chg": 1.56
+     "name": "PDD",
+     "chg": 2.84
     },
     {
-     "name": "ADBE",
-     "chg": 0.34
+     "name": "JD",
+     "chg": 0.89
     },
     {
-     "name": "CRM",
-     "chg": -1.56
+     "name": "BABA",
+     "chg": 0.61
     },
     {
-     "name": "PLTR",
-     "chg": -2.08
-    },
-    {
-     "name": "MSFT",
-     "chg": -3.63
-    },
-    {
-     "name": "NOW",
-     "chg": -3.75
-    },
-    {
-     "name": "ORCL",
-     "chg": -9.38
+     "name": "BIDU",
+     "chg": -1.76
     }
    ],
    "day": 0,
    "action": "QUIET"
   },
   {
-   "theme": "CHINA TECH",
-   "etf": "KWEB",
-   "theme_chg": -1.45,
-   "rs": 0.01,
-   "best": "JD",
-   "best_chg": -0.63,
-   "best_above_open": false,
+   "theme": "SPACE",
+   "etf": "UFO",
+   "theme_chg": 1.37,
+   "rs": 0.89,
+   "best": "SPCX",
+   "best_chg": 5.34,
+   "best_above_open": true,
    "members": [
     {
-     "name": "JD",
-     "chg": -0.63
+     "name": "SPCX",
+     "chg": 5.34
     },
     {
-     "name": "PDD",
-     "chg": -1.65
+     "name": "RKLB",
+     "chg": 4.66
     },
     {
-     "name": "BABA",
-     "chg": -2.15
+     "name": "LUNR",
+     "chg": 1.32
     },
     {
-     "name": "BIDU",
-     "chg": -4.68
+     "name": "ASTS",
+     "chg": 1.15
+    },
+    {
+     "name": "PL",
+     "chg": 0.75
     }
    ],
    "day": 0,
@@ -432,253 +189,471 @@
   {
    "theme": "MAG 7",
    "etf": "MAGS",
-   "theme_chg": -2.52,
-   "rs": -1.06,
-   "best": "META",
-   "best_chg": -0.26,
-   "best_above_open": false,
+   "theme_chg": 0.88,
+   "rs": 0.4,
+   "best": "MSFT",
+   "best_chg": 3.01,
+   "best_above_open": true,
    "members": [
     {
-     "name": "META",
-     "chg": -0.26
-    },
-    {
-     "name": "AAPL",
-     "chg": -0.32
+     "name": "MSFT",
+     "chg": 3.01
     },
     {
      "name": "AMZN",
-     "chg": -1.67
+     "chg": 1.55
+    },
+    {
+     "name": "META",
+     "chg": 1.51
+    },
+    {
+     "name": "AAPL",
+     "chg": 1.12
+    },
+    {
+     "name": "NVDA",
+     "chg": -0.14
     },
     {
      "name": "GOOGL",
-     "chg": -2.21
+     "chg": -1.19
     },
     {
      "name": "TSLA",
-     "chg": -3.23
-    },
-    {
-     "name": "MSFT",
-     "chg": -3.63
-    },
-    {
-     "name": "NVDA",
-     "chg": -8.07
+     "chg": -1.28
     }
    ],
    "day": 0,
-   "action": "WEAK"
-  },
-  {
-   "theme": "SPACE",
-   "etf": "UFO",
-   "theme_chg": -2.84,
-   "rs": -1.38,
-   "best": "SPCX",
-   "best_chg": -5.01,
-   "best_above_open": false,
-   "members": [
-    {
-     "name": "SPCX",
-     "chg": -5.01
-    },
-    {
-     "name": "RKLB",
-     "chg": -6.95
-    },
-    {
-     "name": "LUNR",
-     "chg": -6.98
-    },
-    {
-     "name": "PL",
-     "chg": -7.22
-    },
-    {
-     "name": "ASTS",
-     "chg": -8.36
-    }
-   ],
-   "day": 0,
-   "action": "WEAK"
-  },
-  {
-   "theme": "TECH",
-   "etf": "XLK",
-   "theme_chg": -3.78,
-   "rs": -2.31,
-   "best": "AAPL",
-   "best_chg": -0.32,
-   "best_above_open": false,
-   "members": [
-    {
-     "name": "AAPL",
-     "chg": -0.32
-    },
-    {
-     "name": "MSFT",
-     "chg": -3.63
-    },
-    {
-     "name": "AVGO",
-     "chg": -7.86
-    },
-    {
-     "name": "NVDA",
-     "chg": -8.07
-    },
-    {
-     "name": "ORCL",
-     "chg": -9.38
-    }
-   ],
-   "day": 0,
-   "action": "WEAK"
-  },
-  {
-   "theme": "URANIUM",
-   "etf": "URA",
-   "theme_chg": -3.77,
-   "rs": -2.31,
-   "best": "CCJ",
-   "best_chg": -2.98,
-   "best_above_open": false,
-   "members": [
-    {
-     "name": "CCJ",
-     "chg": -2.98
-    },
-    {
-     "name": "NXE",
-     "chg": -3.2
-    },
-    {
-     "name": "UEC",
-     "chg": -5.6
-    },
-    {
-     "name": "UUUU",
-     "chg": -6.95
-    },
-    {
-     "name": "LEU",
-     "chg": -8.21
-    }
-   ],
-   "day": 0,
-   "action": "WEAK"
-  },
-  {
-   "theme": "MEMORY",
-   "etf": "DRAM",
-   "theme_chg": -5.15,
-   "rs": -3.69,
-   "best": "SNDK",
-   "best_chg": 0.81,
-   "best_above_open": true,
-   "members": [
-    {
-     "name": "SNDK",
-     "chg": 0.81
-    },
-    {
-     "name": "WDC",
-     "chg": -4.3
-    },
-    {
-     "name": "MU",
-     "chg": -4.52
-    },
-    {
-     "name": "STX",
-     "chg": -6.72
-    }
-   ],
-   "day": 0,
-   "action": "WEAK"
-  },
-  {
-   "theme": "SEMIS",
-   "etf": "SMH",
-   "theme_chg": -6.09,
-   "rs": -4.63,
-   "best": "MU",
-   "best_chg": -4.52,
-   "best_above_open": true,
-   "members": [
-    {
-     "name": "MU",
-     "chg": -4.52
-    },
-    {
-     "name": "TSM",
-     "chg": -4.64
-    },
-    {
-     "name": "AMAT",
-     "chg": -6.54
-    },
-    {
-     "name": "LRCX",
-     "chg": -6.9
-    },
-    {
-     "name": "AVGO",
-     "chg": -7.86
-    },
-    {
-     "name": "NVDA",
-     "chg": -8.07
-    },
-    {
-     "name": "AMD",
-     "chg": -8.34
-    }
-   ],
-   "day": 0,
-   "action": "WEAK"
+   "action": "QUIET"
   },
   {
    "theme": "AI DATACENTER",
    "etf": null,
-   "theme_chg": -6.62,
-   "rs": -5.16,
-   "best": "ANET",
-   "best_chg": -2.54,
+   "theme_chg": 0.75,
+   "rs": 0.27,
+   "best": "DELL",
+   "best_chg": 2.4,
    "best_above_open": true,
    "members": [
     {
-     "name": "ANET",
-     "chg": -2.54
-    },
-    {
-     "name": "ETN",
-     "chg": -3.73
-    },
-    {
-     "name": "NVT",
-     "chg": -5.14
-    },
-    {
-     "name": "SMCI",
-     "chg": -5.45
-    },
-    {
      "name": "DELL",
-     "chg": -5.67
+     "chg": 2.4
     },
     {
      "name": "VRT",
-     "chg": -6.82
+     "chg": 2.33
     },
     {
-     "name": "NBIS",
-     "chg": -11.64
+     "name": "SMCI",
+     "chg": 2.17
+    },
+    {
+     "name": "ANET",
+     "chg": 1.03
+    },
+    {
+     "name": "ETN",
+     "chg": 0.23
+    },
+    {
+     "name": "NVT",
+     "chg": -0.05
     },
     {
      "name": "CRWV",
-     "chg": -12.01
+     "chg": -0.84
+    },
+    {
+     "name": "NBIS",
+     "chg": -1.26
+    }
+   ],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "MEMORY",
+   "etf": "DRAM",
+   "theme_chg": 0.58,
+   "rs": 0.1,
+   "best": "STX",
+   "best_chg": 0.79,
+   "best_above_open": true,
+   "members": [
+    {
+     "name": "STX",
+     "chg": 0.79
+    },
+    {
+     "name": "WDC",
+     "chg": -0.11
+    },
+    {
+     "name": "MU",
+     "chg": -1.68
+    },
+    {
+     "name": "SNDK",
+     "chg": -1.77
+    }
+   ],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "URANIUM",
+   "etf": "URA",
+   "theme_chg": 0.44,
+   "rs": -0.04,
+   "best": "LEU",
+   "best_chg": 3.31,
+   "best_above_open": true,
+   "members": [
+    {
+     "name": "LEU",
+     "chg": 3.31
+    },
+    {
+     "name": "NXE",
+     "chg": 2.42
+    },
+    {
+     "name": "UEC",
+     "chg": 1.78
+    },
+    {
+     "name": "CCJ",
+     "chg": 0.51
+    },
+    {
+     "name": "UUUU",
+     "chg": 0.18
+    }
+   ],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "ENERGY",
+   "etf": "XLE",
+   "theme_chg": 0.26,
+   "rs": -0.23,
+   "best": "SLB",
+   "best_chg": 1.58,
+   "best_above_open": true,
+   "members": [
+    {
+     "name": "SLB",
+     "chg": 1.58
+    },
+    {
+     "name": "COP",
+     "chg": 0.56
+    },
+    {
+     "name": "XOM",
+     "chg": 0.35
+    },
+    {
+     "name": "CVX",
+     "chg": 0.22
+    },
+    {
+     "name": "EOG",
+     "chg": 0.06
+    },
+    {
+     "name": "OXY",
+     "chg": -0.27
+    },
+    {
+     "name": "BE",
+     "chg": -3.34
+    }
+   ],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "SEMIS",
+   "etf": "SMH",
+   "theme_chg": -0.03,
+   "rs": -0.51,
+   "best": "AMAT",
+   "best_chg": 1.45,
+   "best_above_open": false,
+   "members": [
+    {
+     "name": "AMAT",
+     "chg": 1.45
+    },
+    {
+     "name": "AVGO",
+     "chg": 0.81
+    },
+    {
+     "name": "NVDA",
+     "chg": -0.14
+    },
+    {
+     "name": "LRCX",
+     "chg": -0.75
+    },
+    {
+     "name": "TSM",
+     "chg": -0.96
+    },
+    {
+     "name": "MU",
+     "chg": -1.68
+    },
+    {
+     "name": "AMD",
+     "chg": -2.22
+    }
+   ],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "REGIONAL BANK",
+   "etf": "KRE",
+   "theme_chg": -0.06,
+   "rs": -0.54,
+   "best": "KEY",
+   "best_chg": 1.13,
+   "best_above_open": true,
+   "members": [
+    {
+     "name": "KEY",
+     "chg": 1.13
+    },
+    {
+     "name": "ZION",
+     "chg": 0.37
+    },
+    {
+     "name": "CFG",
+     "chg": 0.32
+    },
+    {
+     "name": "HBAN",
+     "chg": -0.28
+    },
+    {
+     "name": "RF",
+     "chg": -0.53
+    }
+   ],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "HEALTHCARE",
+   "etf": "XLV",
+   "theme_chg": -0.15,
+   "rs": -0.63,
+   "best": "UNH",
+   "best_chg": 0.85,
+   "best_above_open": false,
+   "members": [
+    {
+     "name": "UNH",
+     "chg": 0.85
+    },
+    {
+     "name": "ABBV",
+     "chg": 0.5
+    },
+    {
+     "name": "MRK",
+     "chg": 0.5
+    },
+    {
+     "name": "JNJ",
+     "chg": -0.08
+    },
+    {
+     "name": "LLY",
+     "chg": -0.3
+    }
+   ],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "GENOMICS",
+   "etf": "ARKG",
+   "theme_chg": -0.16,
+   "rs": -0.64,
+   "best": "TWST",
+   "best_chg": 4.97,
+   "best_above_open": true,
+   "members": [
+    {
+     "name": "TWST",
+     "chg": 4.97
+    },
+    {
+     "name": "ILMN",
+     "chg": 1.58
+    },
+    {
+     "name": "BEAM",
+     "chg": -0.07
+    },
+    {
+     "name": "CRSP",
+     "chg": -1.38
+    },
+    {
+     "name": "NTLA",
+     "chg": -3.74
+    }
+   ],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "CRYPTO BROKERS",
+   "etf": null,
+   "theme_chg": -0.21,
+   "rs": -0.69,
+   "best": "HOOD",
+   "best_chg": 0.15,
+   "best_above_open": false,
+   "members": [
+    {
+     "name": "HOOD",
+     "chg": 0.15
+    },
+    {
+     "name": "COIN",
+     "chg": 0.1
+    },
+    {
+     "name": "GLXY",
+     "chg": -0.1
+    },
+    {
+     "name": "MSTR",
+     "chg": -0.98
+    }
+   ],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "SILVER",
+   "etf": "SLV",
+   "theme_chg": -0.43,
+   "rs": -0.91,
+   "best": "PAAS",
+   "best_chg": 0.22,
+   "best_above_open": true,
+   "members": [
+    {
+     "name": "PAAS",
+     "chg": 0.22
+    },
+    {
+     "name": "AG",
+     "chg": -0.63
+    },
+    {
+     "name": "HL",
+     "chg": -0.95
+    }
+   ],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "BITCOIN",
+   "etf": "IBIT",
+   "theme_chg": -0.44,
+   "rs": -0.93,
+   "best": "IBIT",
+   "best_chg": -0.44,
+   "best_above_open": false,
+   "members": [],
+   "day": 0,
+   "action": "QUIET"
+  },
+  {
+   "theme": "GOLD",
+   "etf": "IAU",
+   "theme_chg": -0.62,
+   "rs": -1.1,
+   "best": "IAU",
+   "best_chg": -0.62,
+   "best_above_open": false,
+   "members": [],
+   "day": 0,
+   "action": "WEAK"
+  },
+  {
+   "theme": "GOLD MINERS",
+   "etf": "GDX",
+   "theme_chg": -0.85,
+   "rs": -1.33,
+   "best": "AEM",
+   "best_chg": 0.17,
+   "best_above_open": false,
+   "members": [
+    {
+     "name": "AEM",
+     "chg": 0.17
+    },
+    {
+     "name": "WPM",
+     "chg": -0.19
+    },
+    {
+     "name": "NEM",
+     "chg": -1.07
+    },
+    {
+     "name": "AU",
+     "chg": -1.24
+    },
+    {
+     "name": "KGC",
+     "chg": -1.58
+    }
+   ],
+   "day": 0,
+   "action": "WEAK"
+  },
+  {
+   "theme": "UTILITIES",
+   "etf": "XLU",
+   "theme_chg": -1.04,
+   "rs": -1.52,
+   "best": "VST",
+   "best_chg": 1.42,
+   "best_above_open": true,
+   "members": [
+    {
+     "name": "VST",
+     "chg": 1.42
+    },
+    {
+     "name": "SO",
+     "chg": -0.25
+    },
+    {
+     "name": "DUK",
+     "chg": -1.08
+    },
+    {
+     "name": "CEG",
+     "chg": -1.25
+    },
+    {
+     "name": "NEE",
+     "chg": -1.87
     }
    ],
    "day": 0,
@@ -687,80 +662,72 @@
   {
    "theme": "PHOTONICS",
    "etf": null,
-   "theme_chg": -7.76,
-   "rs": -6.3,
-   "best": "CIEN",
-   "best_chg": -5.17,
+   "theme_chg": -1.07,
+   "rs": -1.55,
+   "best": "LITE",
+   "best_chg": 0.82,
    "best_above_open": true,
    "members": [
     {
-     "name": "CIEN",
-     "chg": -5.17
-    },
-    {
      "name": "LITE",
-     "chg": -5.77
-    },
-    {
-     "name": "MKSI",
-     "chg": -6.46
+     "chg": 0.82
     },
     {
      "name": "IPGP",
-     "chg": -6.66
-    },
-    {
-     "name": "COHR",
-     "chg": -9.59
-    },
-    {
-     "name": "AAOI",
-     "chg": -10.27
+     "chg": 0.25
     },
     {
      "name": "FN",
-     "chg": -10.39
+     "chg": -0.43
+    },
+    {
+     "name": "AAOI",
+     "chg": -0.73
+    },
+    {
+     "name": "MKSI",
+     "chg": -1.42
+    },
+    {
+     "name": "CIEN",
+     "chg": -2.42
+    },
+    {
+     "name": "COHR",
+     "chg": -3.53
     }
    ],
    "day": 0,
    "action": "WEAK"
   },
   {
-   "theme": "BITCOIN",
-   "etf": "IBIT",
-   "theme_chg": -8.05,
-   "rs": -6.59,
-   "best": "IBIT",
-   "best_chg": -8.05,
-   "best_above_open": false,
-   "members": [],
-   "day": 0,
-   "action": "WEAK"
-  },
-  {
-   "theme": "CRYPTO BROKERS",
-   "etf": null,
-   "theme_chg": -8.29,
-   "rs": -6.82,
-   "best": "HOOD",
-   "best_chg": -5.67,
+   "theme": "MATERIALS",
+   "etf": "XLB",
+   "theme_chg": -1.12,
+   "rs": -1.6,
+   "best": "FCX",
+   "best_chg": -0.34,
    "best_above_open": false,
    "members": [
     {
-     "name": "HOOD",
-     "chg": -5.67
+     "name": "FCX",
+     "chg": -0.34
     },
     {
-     "name": "COIN",
-     "chg": -6.25
+     "name": "LIN",
+     "chg": -0.92
     },
     {
-     "name": "MSTR",
-     "chg": -9.26
+     "name": "NUE",
+     "chg": -1.06
     },
     {
-     "name": "GLXY",
-     "chg": -11.98
+     "name": "APD",
+     "chg": -1.13
+    },
+    {
+     "name": "SHW",
+     "chg": -1.56
     }
    ],
    "day": 0,
@@ -769,39 +736,72 @@
   {
    "theme": "CRYPTO MINERS",
    "etf": "WGMI",
-   "theme_chg": -9.51,
-   "rs": -8.05,
-   "best": "CIFR",
-   "best_chg": -5.09,
+   "theme_chg": -1.3,
+   "rs": -1.78,
+   "best": "HUT",
+   "best_chg": 1.27,
    "best_above_open": true,
    "members": [
     {
-     "name": "CIFR",
-     "chg": -5.09
-    },
-    {
      "name": "HUT",
-     "chg": -8.03
-    },
-    {
-     "name": "RIOT",
-     "chg": -8.77
-    },
-    {
-     "name": "IREN",
-     "chg": -11.17
+     "chg": 1.27
     },
     {
      "name": "CLSK",
-     "chg": -11.5
+     "chg": 0.74
+    },
+    {
+     "name": "IREN",
+     "chg": 0.49
     },
     {
      "name": "MARA",
-     "chg": -12.81
+     "chg": -0.42
     },
     {
      "name": "WULF",
-     "chg": -14.45
+     "chg": -0.47
+    },
+    {
+     "name": "RIOT",
+     "chg": -2.36
+    },
+    {
+     "name": "CIFR",
+     "chg": -3.31
+    }
+   ],
+   "day": 0,
+   "action": "WEAK"
+  },
+  {
+   "theme": "BIOTECH",
+   "etf": "XBI",
+   "theme_chg": -2.24,
+   "rs": -2.72,
+   "best": "REGN",
+   "best_chg": 2.3,
+   "best_above_open": true,
+   "members": [
+    {
+     "name": "REGN",
+     "chg": 2.3
+    },
+    {
+     "name": "ALNY",
+     "chg": 0.29
+    },
+    {
+     "name": "AMGN",
+     "chg": -0.04
+    },
+    {
+     "name": "GILD",
+     "chg": -0.93
+    },
+    {
+     "name": "VRTX",
+     "chg": -1.12
     }
    ],
    "day": 0,
